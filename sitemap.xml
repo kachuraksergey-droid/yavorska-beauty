@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap для односторінкового сайту YAVORSKA BEAUTY.
+     TODO: заміни example.com на свій реальний домен (з https://).
+     lastmod онови на дату останнього оновлення сайту, якщо змінюватимеш контент. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/</loc>
+    <lastmod>2026-06-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

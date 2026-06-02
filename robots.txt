@@ -1,0 +1,8 @@
+# robots.txt — YAVORSKA BEAUTY
+# Дозволяємо індексацію всього сайту всіма пошуковими системами.
+
+User-agent: *
+Allow: /
+
+# TODO: заміни example.com на свій реальний домен (з https://)
+Sitemap: https://example.com/sitemap.xml
